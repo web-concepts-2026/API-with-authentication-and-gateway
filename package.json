@@ -1,0 +1,17 @@
+{
+  "name": "api-with-authentication-and-gateway",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.9"
+  }
+}
